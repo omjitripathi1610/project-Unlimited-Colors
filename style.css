@@ -1,0 +1,43 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    padding: 10px;
+    margin: 10px;
+    background-color: #dfe0f0;
+
+    border: 2px dotted  #20245B;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    
+.btn-container{
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid #20245B;
+    border-radius: 10px;
+
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    width:fit-content;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid #20245B;
+    border-radius: 10px;
+    justify-content: center;
+    background-color: #20245B;
+    color: rgb(232, 244, 240); 
+    font-size: 20px;
+}
